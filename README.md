@@ -8,7 +8,7 @@
     </td>
     <td width="50%" align="center" valign="middle">
       <!-- Right Column Collapsible Box -->
-      07:38 PM[Afk!!(c+h/dnc/w2i)] But u primised me that youf roleplay as pregnant sans with me
+      Please stop copying my ponies or taking inspo! Asking is very much appreciated.
       <details>
         <summary><code>&nbsp;&nbsp; Wip! &nbsp;&nbsp;&nbsp;</code></summary>
         <br>
